@@ -1,0 +1,21 @@
+ProductID,Name,Category,Price,Description
+1,Wireless Earbuds,Electronics,49.99,Bluetooth 5.0 earbuds with noise cancellation
+2,Running Shoes,Footwear,89.99,Lightweight running shoes with cushioned sole
+3,Laptop Stand,Accessories,34.99,Adjustable aluminium laptop stand
+4,Yoga Mat,Fitness,24.99,Non-slip eco-friendly yoga mat
+5,Smart Watch,Electronics,199.99,Fitness tracker with heart rate monitor
+6,Coffee Maker,Kitchen,59.99,Programmable drip coffee maker
+7,Backpack,Accessories,44.99,Water-resistant travel backpack 30L
+8,Protein Powder,Health,29.99,Whey protein isolate 2 lb vanilla
+9,Desk Lamp,Office,22.99,LED desk lamp with adjustable brightness
+10,Bluetooth Speaker,Electronics,39.99,Portable waterproof Bluetooth speaker
+11,Resistance Bands,Fitness,14.99,Set of 5 resistance bands various strengths
+12,Phone Case,Accessories,12.99,Shockproof phone case with card holder
+13,Water Bottle,Fitness,18.99,Insulated stainless steel water bottle 32oz
+14,Mechanical Keyboard,Electronics,74.99,RGB mechanical keyboard with blue switches
+15,Subscription Box,Premium,99.99,Monthly curated premium product subscription
+16,Gift Card 50,Voucher,50.00,$50 store gift card
+17,Gift Card 100,Voucher,100.00,$100 store gift card
+18,Premium Membership,Premium,149.99,Annual premium membership with free shipping
+19,Basic T-Shirt,Clothing,19.99,100% cotton crew neck t-shirt
+20,Scented Candle,Home,16.99,Soy wax lavender scented candle
